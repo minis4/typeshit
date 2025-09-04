@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minis Task Manager PWA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+  <h1>✅ Minis Task Manager</h1>
+  <input type="text" id="taskInput" placeholder="Enter a task">
+  <button id="addTask">Add Task</button>
+  <ul id="taskList"></ul>
+  <script src="app.js"></script>
+
+  <!-- Header -->
+  <header>
+    <h1>🚀 My Awesome PWA</h1>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Card 1 -->
+    <div class="card">
+      <h2>💡 Minis Quote of the Day</h2>
+      <p id="quote">With ALLAH all is possible!</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <h2>📅 Today’s Date</h2>
+      <p id="date">Minis day</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <h2>⚡ Minis PWA Features</h2>
+      <ul>
+        <li>✅ Works offline</li>
+        <li>✅ Installable on mobile/desktop</li>
+        <li>✅ Fast and responsive</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ using HTML, CSS, and JS not yet Ts</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
